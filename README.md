@@ -64,8 +64,8 @@ tabels:
 -   Excel
 
 ## 📸 Dashboard Preview
-![Dashboard]()
-![Photo]()
+![Dashboard](Dashboard.png)
+![Photo](Photo.png)
 
 ## 🚀 How to Use
 
